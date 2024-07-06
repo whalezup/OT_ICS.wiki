@@ -13,7 +13,7 @@ I have mapped training courses/certification to achieve by Dec 2024:
 2. Getting Started in ICS/OT Cyber Security Playlist by Mike Holcomb 
    https://www.youtube.com/playlist?list=PLOSJSv0hbPZAlINIh1HcB0L8AZcSPc80g
 3. IEC 62443 [Industrial Cybersecurity Foundation]
-   Potentially from TUVSUD (https://www.tuvsud.com/en-sg/services/training/instructor-led-courses/iec-62443-industrial-cybersecurity-foundation)
+   Potentially from TÜV SÜD Academy (https://www.tuvsud.com/en-sg/services/training/instructor-led-courses/iec-62443-industrial-cybersecurity-foundation)
 4. The IEC 62443 Standards Plainly Explained (Well presented by Mark Cooksley)
    https://www.youtube.com/watch?v=UNTmKT36cXQ&list=PL8LuAcvawDe5IlCjKtupOgcfkQqiU3o_C&index=6&pp=iAQB
 
