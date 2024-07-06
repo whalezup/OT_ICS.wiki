@@ -16,6 +16,8 @@ I have mapped training courses/certification to achieve by Dec 2024:
    Potentially from TÜV SÜD Academy (https://www.tuvsud.com/en-sg/services/training/instructor-led-courses/iec-62443-industrial-cybersecurity-foundation)
 4. The IEC 62443 Standards Plainly Explained (Well presented by Mark Cooksley)
    https://www.youtube.com/watch?v=UNTmKT36cXQ&list=PL8LuAcvawDe5IlCjKtupOgcfkQqiU3o_C&index=6&pp=iAQB
+5. Techology in Industry Networks (Video playlist by Mark Cooksley)
+   https://www.youtube.com/playlist?list=PL8LuAcvawDe5UZMztafTR0ahuA-3fW2ok
 
 
 
