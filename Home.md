@@ -2,13 +2,13 @@ Welcome to the OT_ICS wiki!
 
 This documents my cybersecurity learning journey from IT to OT/ICS. This wiki also becomes my central reference to keep myself on track towards the objective.
 
-# [PEOPLE]
+# PEOPLE
 The learning starts from knowledge shared be many generous people from the internet. 
 The growing lists of people are:
 * Mike Holcomb (https://www.linkedin.com/in/mikeholcomb)
 * Rob M Lee (https://www.linkedin.com/in/robmichaellee)
 
-# [PROCESS]
+# PROCESS
 Map of training courses/certification to achieve by Dec 2024:
 1. 12 training modules of Industrial Control Systems Joint Working Group (ICSJWG) provided by Cybersecurity & Infrastructure Security Agency (CISA)
    https://ics-training.inl.gov/learn
