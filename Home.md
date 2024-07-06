@@ -7,7 +7,7 @@ The growing lists of people are:
 * Mike Holcomb (https://www.linkedin.com/in/mikeholcomb)
 * Rob M Lee (https://www.linkedin.com/in/robmichaellee)
  
-I have mapped training courses/certification to achieve:
+I have mapped training courses/certification to achieve by Dec 2024:
 1. 12 training modules of Industrial Control Systems Joint Working Group (ICSJWG) provided by Cybersecurity & Infrastructure Security Agency (CISA)
    https://ics-training.inl.gov/learn
 2. Getting Started in ICS/OT Cyber Security Playlist by Mike Holcomb 
