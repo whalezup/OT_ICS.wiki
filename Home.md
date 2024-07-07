@@ -20,6 +20,8 @@ Map of training courses/certification to achieve by Dec 2024:
    https://www.youtube.com/watch?v=UNTmKT36cXQ&list=PL8LuAcvawDe5IlCjKtupOgcfkQqiU3o_C&index=6&pp=iAQB
 5. Techology in Industry Networks (Video playlist by Mark Cooksley)
    https://www.youtube.com/playlist?list=PL8LuAcvawDe5UZMztafTR0ahuA-3fW2ok
+6. SANS ICS Security (ICS Concepts)
+   https://www.youtube.com/playlist?list=PLjoUWqjR7qXhGruLWvAewVkJ05Nh8z4O8
 
 
 
