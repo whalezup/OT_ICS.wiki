@@ -29,5 +29,8 @@ Map of training courses/certification/reading planned to achieve by end Dec 2024
 # READINGS
 1. Building Cyber Resilience in the water sector 
    https://nozomi.drift.click/Water-Utilities-White-Paper
+2. Guide to Operational Technology (OT) Security (NIST)
+   https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf
+
 
 
