@@ -7,6 +7,7 @@ The learning starts from knowledge shared be many generous people from the inter
 The growing lists of people are:
 * Mike Holcomb (https://www.linkedin.com/in/mikeholcomb)
 * Rob M Lee (https://www.linkedin.com/in/robmichaellee)
+* M. Yousuf Faisal (https://www.linkedin.com/in/yousufzubairi)
 
 # PROCESS
 Map of training courses/certification to achieve by Dec 2024:
@@ -22,6 +23,8 @@ Map of training courses/certification to achieve by Dec 2024:
    https://www.youtube.com/playlist?list=PL8LuAcvawDe5UZMztafTR0ahuA-3fW2ok
 6. SANS ICS Security (ICS Concepts)
    https://www.youtube.com/playlist?list=PLjoUWqjR7qXhGruLWvAewVkJ05Nh8z4O8
+7. The OT Security Dozen – a 12-part series on building an OT/ICS cybersecurity program
+   https://gca.isa.org/blog/ot-security-dozen-series-on-building-an-ot/ics-cybersecurity-program
 
 
 
