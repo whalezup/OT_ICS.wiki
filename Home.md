@@ -26,5 +26,8 @@ Map of training courses/certification to achieve by Dec 2024:
 7. The OT Security Dozen – a 12-part series on building an OT/ICS cybersecurity program
    https://gca.isa.org/blog/ot-security-dozen-series-on-building-an-ot/ics-cybersecurity-program
 
+# READINGS
+1. Building Cyber Resilience in the water sector 
+   https://nozomi.drift.click/Water-Utilities-White-Paper
 
 
