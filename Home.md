@@ -10,7 +10,7 @@ The growing lists of people are:
 * M. Yousuf Faisal (https://www.linkedin.com/in/yousufzubairi)
 
 # PROCESS
-Map of training courses/certification to achieve by Dec 2024:
+Map of training courses/certification/reading planned to achieve by end Dec 2024:
 1. 12 training modules of Industrial Control Systems Joint Working Group (ICSJWG) provided by Cybersecurity & Infrastructure Security Agency (CISA)
    https://ics-training.inl.gov/learn
 2. Getting Started in ICS/OT Cyber Security Playlist by Mike Holcomb 
@@ -23,7 +23,7 @@ Map of training courses/certification to achieve by Dec 2024:
    https://www.youtube.com/playlist?list=PL8LuAcvawDe5UZMztafTR0ahuA-3fW2ok
 6. SANS ICS Security (ICS Concepts)
    https://www.youtube.com/playlist?list=PLjoUWqjR7qXhGruLWvAewVkJ05Nh8z4O8
-7. The OT Security Dozen – a 12-part series on building an OT/ICS cybersecurity program
+7. The OT Security Dozen – a 12-part series on building an OT/ICS cybersecurity program (currently only 4-part are available)
    https://gca.isa.org/blog/ot-security-dozen-series-on-building-an-ot/ics-cybersecurity-program
 
 # READINGS
