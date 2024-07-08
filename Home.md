@@ -25,6 +25,8 @@ Map of training courses/certification/reading planned to achieve by end Dec 2024
    https://www.youtube.com/playlist?list=PLjoUWqjR7qXhGruLWvAewVkJ05Nh8z4O8
 7. The OT Security Dozen – a 12-part series on building an OT/ICS cybersecurity program (currently only 4-part are available)
    https://gca.isa.org/blog/ot-security-dozen-series-on-building-an-ot/ics-cybersecurity-program
+8. SANS ICS Security Summit & Training 2023
+   https://www.youtube.com/playlist?list=PLjoUWqjR7qXg2jik1KxUFX1UI4IDyMyIu
 
 # READINGS
 1. Building Cyber Resilience in the water sector 
