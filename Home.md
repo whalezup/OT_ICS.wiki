@@ -33,6 +33,7 @@ Map of training courses/certification/reading planned to achieve by end Dec 2024
 2. [Guide to Operational Technology (OT) Security (NIST)](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf)
 3. [SANS: Industrial Control Systems Library](https://www.sans.org/blog/industrial-control-systems-library/?msc=ics-lp)
 4. [Recommended Practice: Improving ICS CyberSecurity with Defence-in-Depth Strategies](https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf)
+5. [CISA Industrial Control Systems](https://www.cisa.gov/topics/industrial-control-systems)
 
 
 
