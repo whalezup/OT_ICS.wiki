@@ -1,30 +1,30 @@
 ## 1. Edge Computing and IoT Integration
 Use Case: Processing sensor data at the edge to reduce network bandwidth and latency, performing initial data analysis, and managing IoT devices.
 
-Microservices and Containers:
-* Data Preprocessing: Containerized microservices can perform data cleaning, normalization, and feature extraction at the edge, reducing data volume transmitted to the cloud.
-* Local Analytics: Containers can run machine learning models for anomaly detection, predictive maintenance, and quality control locally.
-* IoT Device Management: Microservices can handle device provisioning, configuration, firmware updates, and remote monitoring.
+> Microservices and Containers:
+> * Data Preprocessing: Containerized microservices can perform data cleaning, normalization, and feature extraction at the edge, reducing data volume transmitted to the cloud.
+> * Local Analytics: Containers can run machine learning models for anomaly detection, predictive maintenance, and quality control locally.
+> * IoT Device Management: Microservices can handle device provisioning, configuration, firmware updates, and remote monitoring.
 
-Technologies:
-* Container Orchestration: Kubernetes, Docker Swarm
-* Edge Computing Platforms: AWS Greengrass, Azure IoT Edge
-* Data Streaming: Apache Kafka, MQTT
-* Machine Learning Frameworks: TensorFlow Lite, PyTorch Mobile
+> Technologies:
+> * Container Orchestration: Kubernetes, Docker Swarm
+> * Edge Computing Platforms: AWS Greengrass, Azure IoT Edge
+> * Data Streaming: Apache Kafka, MQTT
+> * Machine Learning Frameworks: TensorFlow Lite, PyTorch Mobile
 
 ## 2. SCADA System Modernization
 Use Case: Breaking down monolithic SCADA systems into smaller, independently deployable services to improve scalability, development speed, and maintainability.
 
-Microservices and Containers:
-* Modular SCADA Components: Decompose SCADA functions (e.g., data acquisition, HMI, alarm management) into microservices.
-* Scalability: Scale individual microservices independently based on workload.
-* Rapid Development: Microservices enable faster development and deployment of new features.
+> Microservices and Containers:
+> * Modular SCADA Components: Decompose SCADA functions (e.g., data acquisition, HMI, alarm management) into microservices.
+> * Scalability: Scale individual microservices independently based on workload.
+> * Rapid Development: Microservices enable faster development and deployment of new features.
 
-Technologies:
-* Container Orchestration: Kubernetes, Docker Swarm
-* SCADA Platforms: OpenSCADA, Ignition
-* Communication Protocols: OPC UA, Modbus
-* API Gateways: Apache APISIX, Kong
+> Technologies:
+> * Container Orchestration: Kubernetes, Docker Swarm
+> * SCADA Platforms: OpenSCADA, Ignition
+> * Communication Protocols: OPC UA, Modbus
+> * API Gateways: Apache APISIX, Kong
 
 ## 3. Cybersecurity Applications
 Use Case: Deploying microservices for intrusion detection, prevention, and security information and event management.
