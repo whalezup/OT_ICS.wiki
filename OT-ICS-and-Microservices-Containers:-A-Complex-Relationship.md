@@ -12,17 +12,17 @@
 * > Agility: Rapid development and deployment.
 * > Scalability: Handling varying workloads efficiently.
 * > Isolation: Protecting components from failures.
-* > While these characteristics seem contrasting, the benefits of microservices and containers are too compelling to ignore.
+> While these characteristics seem contrasting, the benefits of microservices and containers are too compelling to ignore.
 
 ## The Path Forward
-> The transition to microservices containers in OT ICS will likely be gradual and carefully considered:
+The transition to microservices containers in OT ICS will likely be gradual and carefully considered:
 
-> Identify suitable use cases: Start with non-critical functions or new systems that can tolerate potential disruptions.
-> Modularization: Break down existing systems into smaller, independent components.
-> Containerization: Package these components into containers for isolation and portability.
-> Orchestration: Manage containerized services using tools like Kubernetes, adapted for OT environments.
-> Security: Implement robust security measures to protect sensitive data and systems.
-> Testing and validation: Rigorous testing is essential to ensure system reliability and safety.
+* > Identify suitable use cases: Start with non-critical functions or new systems that can tolerate potential disruptions.
+* > Modularization: Break down existing systems into smaller, independent components.
+* > Containerization: Package these components into containers for isolation and portability.
+* > Orchestration: Manage containerized services using tools like Kubernetes, adapted for OT environments.
+* > Security: Implement robust security measures to protect sensitive data and systems.
+* > Testing and validation: Rigorous testing is essential to ensure system reliability and safety.
 
 ## Key Considerations
 * Real-time performance: Careful design and optimization are required to meet strict timing requirements.
