@@ -1,11 +1,11 @@
 # Understanding the Challenge
 ## Operational Technology (OT) Industrial Control Systems (ICS) environments are typically characterized by:
 
-* > Real-time constraints: Systems must respond to events instantaneously.
-* > Determinism: System behavior must be predictable and repeatable.
-* > High reliability: Failures can have catastrophic consequences.
-* > Security concerns: Protecting critical infrastructure from cyber threats.
-* > Legacy systems: Many OT systems are built on older technologies.
+> * Real-time constraints: Systems must respond to events instantaneously.
+> * Determinism: System behavior must be predictable and repeatable.
+> * High reliability: Failures can have catastrophic consequences.
+> * Security concerns: Protecting critical infrastructure from cyber threats.
+> * Legacy systems: Many OT systems are built on older technologies.
 
 ## Microservices and containers, on the other hand, excel in:
 
