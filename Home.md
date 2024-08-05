@@ -35,5 +35,11 @@ Map of training courses/certification/reading planned to achieve by end Dec 2024
 4. [Recommended Practice: Improving ICS CyberSecurity with Defence-in-Depth Strategies](https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf)
 5. [CISA Industrial Control Systems](https://www.cisa.gov/topics/industrial-control-systems)
 
+## CII
+1. [Guide to Conducting Cybersecurity Risk Assessment for CII](https://www.csa.gov.sg/docs/default-source/csa/documents/legislation_supplementary_references/guide-to-conducting-cybersecurity-risk-assessment-for-cii.pdf)
+2. [FAQ-Cybersecurity Risk Assessment for CII](https://www.csa.gov.sg/faqs/cybersecurity-risk-assessment-for-cii)
+3. [Guide to Cyber Threat Modelling](https://www.csa.gov.sg/docs/default-source/csa/documents/legislation_supplementary_references/guide-to-cyber-threat-modelling.pdf)
+4. [Legislation-Supplementary References](https://www.csa.gov.sg/legislation/supplementary-references)
+5. [20240403-CSA First Reading of the Cybersecurity (Amendment) Bill](https://www.csa.gov.sg/News-Events/Press-Releases/2024/csa-first-reading-of-the-cybersecurity-(amendment)-bill)
 
 
