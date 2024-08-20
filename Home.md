@@ -41,7 +41,7 @@ Map of training courses/certification/reading planned to achieve by end Dec 2024
 3. [Guide to Cyber Threat Modelling](https://www.csa.gov.sg/docs/default-source/csa/documents/legislation_supplementary_references/guide-to-cyber-threat-modelling.pdf)
 4. [Legislation-Supplementary References](https://www.csa.gov.sg/legislation/supplementary-references)
 5. [20240403-CSA First Reading of the Cybersecurity (Amendment) Bill](https://www.csa.gov.sg/News-Events/Press-Releases/2024/csa-first-reading-of-the-cybersecurity-(amendment)-bill)
-6. [SG Updates Operational Technology Cybersecurity Masterplan](https://www.csa.gov.sg/News-Events/Press-Releases/2024/singapore-updates-operational-technology-cybersecurity-masterplan)
+6. [20240820-SG Updates Operational Technology Cybersecurity Masterplan](https://www.csa.gov.sg/News-Events/Press-Releases/2024/singapore-updates-operational-technology-cybersecurity-masterplan)
 7. [SG's Operational Technology Cybersecurity Masterplan 2024](https://www.csa.gov.sg/Tips-Resource/publications/2024/operational-technology-cybersecurity-masterplan-2024)
 
 
