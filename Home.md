@@ -46,4 +46,8 @@ Map of training courses/certification/reading planned to achieve by end Dec 2024
 7. [20240820-SG Updates Operational Technology Cybersecurity Masterplan](https://www.csa.gov.sg/News-Events/Press-Releases/2024/singapore-updates-operational-technology-cybersecurity-masterplan)
 8. [SG's Operational Technology Cybersecurity Masterplan 2024](https://www.csa.gov.sg/Tips-Resource/publications/2024/operational-technology-cybersecurity-masterplan-2024)
 
+# TOOLS
+1. [Malcolm](https://malcolm.fyi/)
+2. [Industrial Control Systems Network Protocol Parsers (ICSNPP)](https://github.com/cisagov/ICSNPP)
+
 
