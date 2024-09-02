@@ -35,6 +35,7 @@ Map of training courses/certification/reading planned to achieve by end Dec 2024
 4. [Recommended Practice: Improving ICS CyberSecurity with Defence-in-Depth Strategies](https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf)
 5. [CISA Industrial Control Systems](https://www.cisa.gov/topics/industrial-control-systems)
 6. [CISA Cybersecurity Incident & Vulnerability Response Playbook](https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf)
+7. [ISO/IEC 27001:2013(E)](https://www.itref.ir/uploads/editor/42890b.pdf)
 
 ## CII
 1. [Guide to Conducting Cybersecurity Risk Assessment for CII](https://www.csa.gov.sg/docs/default-source/csa/documents/legislation_supplementary_references/guide-to-conducting-cybersecurity-risk-assessment-for-cii.pdf)
